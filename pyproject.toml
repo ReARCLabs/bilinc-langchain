@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-bilinc"
-version = "0.1.0"
+version = "0.1.1"
 description = "LangChain memory tools and retriever for Bilinc agent memory."
 readme = "README.md"
 license = "MIT"

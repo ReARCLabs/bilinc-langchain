@@ -38,7 +38,7 @@ recall.invoke({"query": "what timezone is the user in?"})
 # [{"key": "support-agent.user.timezone", "value": "Europe/Istanbul", "score": ..., ...}]
 ```
 
-Give both to an agent so it can save and look up memory across sessions:
+Give both to an agent so it can save and look up memory across sessions. The example also needs `pip install -U langchain langchain-anthropic`:
 
 ```python
 from langchain.agents import create_agent
@@ -95,4 +95,4 @@ The unit tests replace the SDK transport with a fake and never reach the network
 
 ## License
 
-MIT for this package. The `bilinc` SDK it depends on has its own license (BUSL-1.1).
+MIT for this package. The `bilinc` SDK it depends on is licensed under Apache-2.0 since version 2.7.5; versions 2.7.3 and 2.7.4 are under BUSL-1.1.
